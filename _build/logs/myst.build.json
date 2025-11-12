@@ -1,0 +1,42 @@
+{
+  "input": {
+    "files": [],
+    "opts": {
+      "execute": false,
+      "pdf": true,
+      "tex": false,
+      "typst": false,
+      "docx": false,
+      "md": false,
+      "xml": false,
+      "meca": false,
+      "cff": false,
+      "site": false,
+      "html": false,
+      "all": false,
+      "doiBib": false,
+      "watch": false,
+      "force": false,
+      "checkLinks": false,
+      "strict": false,
+      "ci": false,
+      "maxSizeWebp": 1572864,
+      "keepHost": false
+    }
+  },
+  "exports": [
+    {
+      "format": "typst",
+      "template": "lapreprint-typst",
+      "articles": [
+        {
+          "file": "/home/wallace2049/jbFirst/intro.md",
+          "level": 0
+        }
+      ],
+      "output": "/home/wallace2049/jbFirst/_build/exports/myst_typst/intro.pdf",
+      "$file": "/home/wallace2049/jbFirst/myst.yml",
+      "$project": "/home/wallace2049/jbFirst"
+    }
+  ]
+}
